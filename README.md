@@ -31,7 +31,5 @@ python data/generate_data.py
 python ml/train_model.py
 python app.py
 ```
-L'application est ensuite accessible sur `http://127.0.0.1:5000` (et la documentation API sur `http://127.0.0.1:5000/api/docs`).
-
 ## Compétences / Tags
 `Python` • `Flask` • `CatBoost` • `Scikit-learn` • `API REST` • `SQL` • `Data Science`
